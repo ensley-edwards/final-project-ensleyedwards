@@ -66,12 +66,12 @@ main section {
 .button {
     display: inline-block;
     padding: 8px 16px;
-    background-color: ;
-    color: ;
+    background-color: #b14d9d;
+    color: #ffffff;
 }
 
 .button:hover {
-    background-color: ;
+    background-color: #35a9e0;
 }
 
 /* Forms */
@@ -81,8 +81,8 @@ input, textarea, button {
 }
 
 button {
-    background-color: ;
-    color: ;
+    background-color: #b14d9d;
+    color: #ffffff;
     border: 0;
     cursor: pointer;
 }
