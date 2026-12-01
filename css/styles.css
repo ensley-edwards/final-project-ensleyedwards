@@ -209,11 +209,18 @@ footer h3 {
     min-width: 0;
 }
 
+.product-details h1 {
+    color: #ede20f;
+    font-family: "Lemon", serif;
+}
+
 .product-info {
     flex: 1 1 300px;
+    font-family: "Comfortaa", sans-serif;
 }
 
 .price {
+    font-family: "Comfortaa", sans-serif;
     font-size: 24px;
     font-weight: bold;
 }
