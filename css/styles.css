@@ -180,6 +180,9 @@ footer h3 {
     gap: 8px;
     max-width: 600px;
     margin: 0 auto;
+}
+
+input {
     color: #ffffff;
 }
 
