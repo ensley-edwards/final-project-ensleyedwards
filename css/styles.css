@@ -81,6 +81,11 @@ input, textarea, button {
     padding: 8px;
 }
 
+input, textarea {
+    color: #ffffff;
+    font-family: "Comfortaa", sans-serif;
+}
+
 button {
     background-color: #b14d9d;
     color: #ffffff;
@@ -181,11 +186,6 @@ footer h3 {
     margin: 0 auto;
 }
 
-input, textarea {
-    color: #ffffff;
-    font-family: "Comfortaa", sans-serif;
-}
-
 .contact-form label {
     color: #35a9e0;
     font-family: "Lemon", serif;
@@ -194,4 +194,31 @@ input, textarea {
 .contact-name {
     color: #ede20f;
     font-family: "Lemon", serif;
+}
+
+/* Product Details */
+
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.product-details img {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.product-info {
+    flex: 1 1 300px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-info input {
+    width: 80px;
+    margin-right: 8px;
 }
