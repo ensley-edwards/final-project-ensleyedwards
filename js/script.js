@@ -12,3 +12,10 @@ $(function () {
         $("#" + $(this).data("tab")).show();
     });
 })
+
+
+// FAQ accordion: open and close the aswer under the question
+$(".faq-question").click(function () {
+    $(this).next(".faq-answer").slideToggle();
+    $(this).toggleClass("faq-open");
+}); 
