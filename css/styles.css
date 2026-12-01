@@ -69,6 +69,7 @@ main section {
     background-color: #b14d9d;
     color: #ffffff;
     font-family: "Comfortaa", sans-serif;
+    border-radius: 20px;
 }
 
 .button:hover {
@@ -87,6 +88,7 @@ button {
     border: 0;
     cursor: pointer;
     font-family: "Comfortaa", sans-serif;
+    border-radius: 20px;
 }
 
 button:hover {
