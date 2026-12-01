@@ -164,3 +164,12 @@ footer h3 {
     font-family: "Lemon", serif;
     color: #ede20f;
 }
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 600px;
+    margin: 0 auto;
+}
