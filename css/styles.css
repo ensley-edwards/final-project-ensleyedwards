@@ -254,3 +254,27 @@ footer h3 {
     border: 1px solid #dddddd;
     border-top: 0;
 }
+
+/* FAQ */
+
+.faq {
+    border-bottom: 1px solid #dddddd;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 16px;
+    text-align: left;
+    background-color: transparent;
+    color: #222222;
+    font-weight: bold;
+}
+
+.faq-open {
+    background-color: #f4f4f4;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 16px;
+}
