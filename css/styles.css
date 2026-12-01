@@ -180,9 +180,6 @@ footer h3 {
     gap: 8px;
     max-width: 600px;
     margin: 0 auto;
-    border-radius: 20px;
-    background-color: #ffffff;
-    color: #000000;
 }
 
 .contact-form label {
