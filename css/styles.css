@@ -89,6 +89,10 @@ button {
     font-family: "Comfortaa", sans-serif;
 }
 
+button:hover {
+    background-color: #35a9e0
+}
+
 /* Footer */
 footer {
     background-color: #000000;
