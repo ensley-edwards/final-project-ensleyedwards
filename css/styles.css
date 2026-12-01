@@ -182,7 +182,7 @@ footer h3 {
     margin: 0 auto;
 }
 
-input {
+input, textarea {
     color: #ffffff;
 }
 
